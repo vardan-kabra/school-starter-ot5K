@@ -28,7 +28,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-size: 14px; lin
 #nav .icon { width: 20px; text-align: center; }
 .sidebar-foot { margin-top: 24px; font-size: 11px; color: #6c7693; padding: 0 10px; }
 
-main { padding: 28px 32px; max-width: 1200px; }
+main { padding: 28px 32px; max-width: 1200px; min-width: 0; }
 .page-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 20px; }
 h1 { font-size: 22px; margin: 0 0 4px; }
 h2 { font-size: 16px; margin: 0 0 12px; }

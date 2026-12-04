@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School Hiring</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-name" id="school-name">School</div>
+        <div class="brand-year">Hiring desk</div>
+        <div id="mode-badge"></div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-foot">Demo data only · school-starter</div>
+    </aside>
+    <main id="main"></main>
+  </div>
+
+  <!-- 1. Fake data (window.SCHOOL_DATA) -->
+  <script src="data/school.js"></script>
+  <script src="data/openings.js"></script>
+  <script src="data/staff.js"></script>
+  <script src="data/candidates.js"></script>
+
+  <!-- 2. The tiny framework (window.App: App.api for data, App.ai for Claude) -->
+  <script src="app.js"></script>
+
+  <!-- 3. Modules: one file each, in sidebar order. ADD NEW MODULES HERE. -->
+  <script src="modules/dashboard.js"></script>
+  <script src="modules/openings.js"></script>
+  <script src="modules/staff.js"></script>
+  <script src="modules/settings.js"></script>
+
+  <!-- 4. Go -->
+  <script>App.start();</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apply · Sunrise Valley School</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="public">
+    <div class="public-head">
+      <div class="school" id="school-line">School</div>
+      <h1 id="role-title">Teaching application</h1>
+      <p class="muted">Takes about 5 minutes. You'll need your CV as a PDF and a quiet place to record a 60-second introduction.</p>
+    </div>
+    <div id="mode-note"></div>
+
+    <form id="apply-form" class="card" novalidate>
+      <div class="field">
+        <label for="openingId">Role</label>
+        <select id="openingId" required></select>
+      </div>
+      <div class="row">
+        <div class="field"><label for="name">Full name</label><input id="name" required autocomplete="name" /></div>
+        <div class="field"><label for="phone">Mobile</label><input id="phone" type="tel" autocomplete="tel" placeholder="10-digit mobile" /></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="email">Email</label><input id="email" type="email" required autocomplete="email" /></div>
+        <div class="field"><label for="experienceYears">Years of teaching experience</label><input id="experienceYears" type="number" min="0" max="50" value="0" /></div>
+      </div>
+      <div class="field"><label for="qualification">Highest qualification</label><input id="qualification" placeholder="e.g. M.Sc Chemistry, Gujarat University (2016)" /></div>
+      <div class="row">
+        <div class="field"><label for="currentSchool">Current school / organisation</label><input id="currentSchool" /></div>
+        <div class="field"><label>&nbsp;</label><label style="font-weight:400"><input id="bEd" type="checkbox" /> I have a B.Ed (or equivalent)</label></div>
+      </div>
+
+      <div class="field">
+        <label for="cv">CV (PDF, max 5 MB)</label>
+        <input id="cv" type="file" accept="application/pdf,.pdf" />
+      </div>
+
+      <div class="field">
+        <label>60-second introduction</label>
+        <div class="recorder" id="recorder">
+          <p class="muted" style="margin-bottom:10px">Tell us who you are, what you teach and why you love it. You can re-record as often as you like.</p>
+          <div class="actions" style="align-items:center">
+            <button type="button" class="primary" id="rec-start">🎙️ Start recording</button>
+            <button type="button" id="rec-stop" disabled>■ Stop</button>
+            <span id="rec-status" class="muted"></span>
+          </div>
+          <div id="rec-transcript" class="transcript" hidden></div>
+          <audio id="rec-audio" controls hidden style="width:100%;margin-top:10px"></audio>
+        </div>
+        <div class="hint" id="rec-hint"></div>
+      </div>
+
+      <div class="field">
+        <label for="aboutMe">A few lines about you <span id="about-req" class="muted">(optional)</span></label>
+        <textarea id="aboutMe" rows="3" maxlength="1500" placeholder="Your teaching style, a lesson you're proud of, why this school…"></textarea>
+      </div>
+
+      <div class="field">
+        <label style="font-weight:400"><input id="consent" type="checkbox" /> I agree that the school may store my application, CV and recording for recruitment, and may use AI tools to help review it. A person makes every hiring decision.</label>
+      </div>
+
+      <div id="form-error"></div>
+      <button type="submit" class="primary" id="submit-btn" style="width:100%;padding:12px">Submit application</button>
+    </form>
+
+    <div id="thanks" class="card" hidden style="text-align:center;padding:40px">
+      <h1>Thank you! 🎉</h1>
+      <p class="muted">Your application has been received. We'll be in touch within a week.</p>
+    </div>
+  </div>
+
+  <script src="data/school.js"></script>
+  <script src="data/openings.js"></script>
+  <script src="data/staff.js"></script>
+  <script src="data/candidates.js"></script>
+  <script src="app.js"></script>
+  <script src="apply.js"></script>
+</body>
+</html>

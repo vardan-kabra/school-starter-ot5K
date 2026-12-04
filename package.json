@@ -1,0 +1,12 @@
+{
+  "name": "school-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mini school recruitment app for the Build with Claude Code workshop",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
